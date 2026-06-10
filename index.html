@@ -36,7 +36,7 @@
     <section id="home" class="banner">
         <div class="container">
             <h1>成林 教授课题组</h1>
-            <p>武汉科技大学大学 高性能钢铁及其应用省部共建协同创新中心学院 人工智能组</p>
+            <p>武汉科技大学 高性能钢铁及其应用省部共建协同创新中心学院 人工智能组</p>
             <p class="slogan">面向科学前沿，探索未知领域</p>
         </div>
     </section>
@@ -69,33 +69,31 @@
             </div>
         </div>
     </section>
-<!-- 实验条件 / 仪器设备 -->
-<section id="facilities" class="container section">
-    <h2 class="section-title">实验条件与设备</h2>
-    <p style="text-align: center; margin-bottom: 30px; color: #666;">
-        课题组依托高性能钢铁材料及省部共建协同创新中心以及省部共建耐火材料与冶金国家重点实验室，拥有先进的科研平台。
-    </p>
-    <div class="facility-grid">
-        <!-- 设备 1 -->
-        <div class="facility-item">
-            <!-- 如果有设备照片，把 src 换成照片路径，如 src="gpu.jpg" -->
-            <img src="5090.jpg" alt="高性能计算平台" class="facility-img">
-            <h3>高性能计算平台</h3>
-            <p>配备 高吞吐量多核运算 服务器，用于深度学习模型训练与大规模数据处理。</p>
+    <!-- 实验条件 / 仪器设备 -->
+    <section id="facilities" class="container section">
+        <h2 class="section-title">实验条件与设备</h2>
+        <p style="text-align: center; margin-bottom: 30px; color: #666;">
+            课题组依托高性能钢铁材料及省部共建协同创新中心以及省部共建耐火材料与冶金国家重点实验室，拥有先进的科研平台。
+        </p>
+        <div class="facility-grid">
+            <div class="facility-item">
+                <!-- 增加 loading="lazy" 和固定宽高比防抖动 -->
+                <img src="5090.jpg" alt="高性能计算平台" class="facility-img" loading="lazy">
+                <h3 style="margin-top:15px;">高性能计算平台</h3>
+                <p>配备高吞吐量多核运算服务器，用于深度学习模型训练与大规模数据处理。</p>
+            </div>
+            <div class="facility-item">
+                <img src="tds.jpg" alt="TDS热脱附谱仪" class="facility-img" loading="lazy">
+                <h3 style="margin-top:15px;">TDS热脱附谱仪</h3>
+                <p>超高真空环境中通过电磁感应加热样品时，利用质谱仪实时观测脱附分子的分析装置。</p>
+            </div>
+            <div class="facility-item">
+                <img src="ls.jpg" alt="拉伸试验机" class="facility-img" loading="lazy">
+                <h3 style="margin-top:15px;">拉伸试验机</h3>
+                <p>适用于金属及非金属材料的拉伸、压缩、弯曲、剪切等多种力学性能试验。</p>
+            </div>
         </div>
-        <!-- 设备 2 -->
-        <div class="facility-item">
-            <img src="tds.jpg" alt="扫描电子显微镜" class="facility-img">
-            <h3>TDS</h3>
-            <p>超高真空环境中通过电磁感应加热样品时，利用质谱仪实时观测脱附分子的分析装置</p>
-        </div>
-        <!-- 设备 3 -->
-        <div class="facility-item">
-            <img src="ls.jpg" alt="X射线衍射仪" class="facility-img">
-            <h3>拉伸机</h3>
-            <p>主要适用于金属及非金属材料的测试，如橡胶、塑料、弹簧钢、轴承钢、不锈钢（以及其它高硬度钢）、铸件、钢板、钢带、有色金属金属线材的拉伸、压缩、弯曲、剪切、剥离、撕裂、两点延伸（需另配引伸计）等多种试验。</p>
-        </div>
-    </div>
+    </section> <!-- 【修复】补全了缺失的闭合标签 -->
 <!-- ========================================== -->
 <!-- 第一部分：指导教师 -->
 <!-- ========================================== -->
@@ -103,7 +101,7 @@
     <h2>指导教师</h2>
     <div class="member-container">
         <div class="team-member">
-            <img src="cl.png" class="avatar" alt="成林教授照片">
+            <img src="cl.png" class="avatar" alt="成林教授照片" loading="lazy">
             <h3>成林 (教授/博导)</h3>
             <p>研究方向：钢铁材料氢脆、第一性原理计算</p>
             <p>邮箱：chenglin@wust.edu.cn</p>
@@ -119,19 +117,19 @@
     <div class="member-container">
         <!-- 博士生 -->
         <div class="team-member">
-            <img src="xk.jpg" class="avatar" alt="夏楷照片">
+            <img src="xk.jpg" class="avatar" alt="夏楷照片" loading="lazy">
             <h3>夏楷 (博士生)</h3>
             <p>2023级，研究方向：氢脆</p>
         </div>
 
         <!-- 硕士生 -->
         <div class="team-member">
-            <img src="jhl.jpg" class="avatar" alt="江鸿林照片">
+            <img src="jhl.jpg" class="avatar" alt="江鸿林照片" loading="lazy">
             <h3>江鸿林 (硕士生)</h3>
             <p>2024级，研究方向：分子动力学</p>
         </div>
         <div class="team-member">
-            <img src="wby.jpg" class="avatar" alt="吴伯洋照片">
+            <img src="wby.jpg" class="avatar" alt="吴伯洋照片" loading="lazy">
             <h3>吴伯洋 (硕士生)</h3>
             <p>2024级，研究方向：管线钢氢脆</p>
         </div>
@@ -142,7 +140,7 @@
             <p>2024级，研究方向：高熵合金逆向设计</p>
         </div>
         <div class="team-member">
-            <img src="wj.jpg" class="avatar" alt="王俊照片">
+            <img src="wj.jpg" class="avatar" alt="王俊照片" loading="lazy">
             <h3>王俊 (硕士生)</h3>
             <p>2024级，研究方向：中锰钢氢脆</p>
         </div>
@@ -172,7 +170,7 @@
     <div class="member-container">
         <!-- 博士毕业生 -->
         <div class="team-member">
-            <img src="xzm.jpg" class="avatar" alt="许泽岷照片">
+            <img src="xzm.jpg" class="avatar" alt="许泽岷照片" loading="lazy">
             <h3>许泽岷 (博士生)</h3>
             <p>2021级，研究方向：第一性原理</p>
             <p>毕业去向：大冶特钢</p>
@@ -180,25 +178,25 @@
 
         <!-- 硕士毕业生 -->
         <div class="team-member">
-            <img src="pan.jpg" class="avatar" alt="潘奥南照片">
+            <img src="pan.jpg" class="avatar" alt="潘奥南照片" loading="lazy">
             <h3>潘奥南 (硕士生)</h3>
             <p>2023级，研究方向：自然语言处理</p>
             <p>毕业去向：钢铁研究设计总院</p>
         </div>
         <div class="team-member">
-            <img src="djy.jpg" class="avatar" alt="董锦阳照片">
+            <img src="djy.jpg" class="avatar" alt="董锦阳照片" loading="lazy">
             <h3>董锦阳 (硕士生)</h3>
             <p>2023级，研究方向：自然语言处理</p>
             <p>毕业去向：武汉城市建设学院</p>
         </div>
         <div class="team-member">
-            <img src="oydk.jpg" class="avatar" alt="欧阳德康照片">
+            <img src="oydk.jpg" class="avatar" alt="欧阳德康照片" loading="lazy">
             <h3>欧阳德康 (硕士生)</h3>
             <p>2023级，研究方向：铝合金掺杂对力学性能影响</p>
             <p>毕业去向：待定</p>
         </div>
         <div class="team-member">
-            <img src="yyw.jpg" class="avatar" alt="袁艺武照片">
+            <img src="yyw.jpg" class="avatar" alt="袁艺武照片" loading="lazy">
             <h3>袁艺武 (硕士生)</h3>
             <p>2023级，研究方向：管线钢氢脆</p>
             <p>毕业去向：航空维修工程</p>
