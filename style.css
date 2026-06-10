@@ -1,0 +1,237 @@
+/* 全局样式重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+/* 通用容器与工具类 */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 60px 0;
+}
+
+.bg-light {
+    background-color: #f9f9f9;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    display: inline-block;
+    padding-bottom: 10px;
+    /* 让标题下划线居中 */
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* 顶部导航 */
+header {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #3498db;
+}
+
+/* Banner 区域 */
+.banner {
+    background-color: #34495e; /* 如果有背景图，可改为 url('banner.jpg') */
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.banner h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.banner .slogan {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    font-style: italic;
+    color: #bdc3c7;
+}
+
+/* 研究方向卡片 */
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #2980b9;
+}
+
+/* 团队成员 */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.team-member {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    background-color: #ddd;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    line-height: 100px;
+    font-size: 1.5rem;
+    color: #666;
+}
+
+/* 论文列表 */
+.pub-list {
+    list-style-position: inside;
+    padding-left: 20px;
+}
+
+.pub-list li {
+    margin-bottom: 15px;
+}
+
+/* 联系我们与页脚 */
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: #bdc3c7;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+}
+
+/* 移动端适配（响应式） */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 5px 10px;
+    }
+    .banner h1 {
+        font-size: 1.8rem;
+    }
+}
+/* --- 实验设备板块样式 --- */
+
+/* 设备网格布局 */
+.facility-grid {
+    display: grid;
+    /* 自动适应宽度，每列最小300px */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 30px;
+}
+
+/* 单个设备卡片 */
+.facility-item {
+    background: #fff;
+    border: 1px solid #e1e1e1;
+    border-radius: 8px;
+    overflow: hidden; /* 防止图片溢出圆角 */
+    transition: box-shadow 0.3s;
+}
+
+.facility-item:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* 设备图片 */
+.facility-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* 保证图片填满且不变形 */
+    background-color: #eee;
+}
+
+/* 设备标题 */
+.facility-item h3 {
+    padding: 15px 20px 5px;
+    font-size: 1.2rem;
+    color: #2c3e50;
+}
+
+/* 设备描述 */
+.facility-item p {
+    padding: 0 20px 20px;
+    font-size: 0.95rem;
+    color: #666;
+}
